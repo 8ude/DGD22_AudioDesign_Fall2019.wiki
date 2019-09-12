@@ -4,6 +4,12 @@ Week 2:
 [Reaper Tutorials for Every Occasion](https://www.reaper.fm/videos.php)
 
 Particularly useful are 
+Starting a New Project
+Fades and Crossfades
+Plugins and FX
+Envelopes and Automation 
+and
+Rendering
 
 [Supplemental FFT Demos](http://www.jezzamon.com/fourier/index.html)
 [Intro to Synthesis](https://www.ableton.com/en/blog/learn-synthesis-in-your-browser/)
