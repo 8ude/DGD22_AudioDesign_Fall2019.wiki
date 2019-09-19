@@ -4,4 +4,4 @@
 
 ### [Week 2 Slides](https://docs.google.com/presentation/d/1uCp9qG44qSKBFDTHUWqf7w2RX-q3x21qzHJB_l5bi_o/edit?usp=sharing)
 
-### [Week 2 Slides](https://docs.google.com/presentation/d/1rb0-dEwuo84gyjXOYSg-MAvuUKLlarhJuXdKG-NkEpI/edit?usp=sharing)
+### [Week 3 Slides](https://docs.google.com/presentation/d/1rb0-dEwuo84gyjXOYSg-MAvuUKLlarhJuXdKG-NkEpI/edit?usp=sharing)
