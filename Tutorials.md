@@ -10,12 +10,12 @@ In the installer, I unchecked the web plugins.  you shouldn't need these.
 
 Then, in Reaper, check Preferences > Video/Rex/Misc and click Show Available Decoder Information.  It should look something like this:
 
-
+![](https://imgur.com/a/YJRBkR5)
 
 
 
 Week 2
 ------
 
-Here's a link to the Week 2 tutorial on Rendering audio.
+[Here's a link to the Week 2 tutorial on Rendering audio](https://docs.google.com/document/d/1u33zeQcDhvRbJRrL2OdQ2vjyfth48lWYiCvT-erEX1c/edit?usp=sharing)
 
