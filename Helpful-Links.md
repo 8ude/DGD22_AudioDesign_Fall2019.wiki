@@ -12,6 +12,9 @@ and
 Rendering
 
 [Supplemental FFT Demos](http://www.jezzamon.com/fourier/index.html)
+
+and
+
 [Intro to Synthesis](https://www.ableton.com/en/blog/learn-synthesis-in-your-browser/)
 
 Week 1:
