@@ -5,17 +5,11 @@ Week 2:
 
 Particularly useful are 
 
-Starting a New Project
-
-Fades and Crossfades
-
-Plugins and FX
-
-Envelopes and Automation 
-
-and
-
-Rendering
+* Starting a New Project
+* Fades and Crossfades
+* Plugins and FX
+* Envelopes and Automation 
+* Rendering
 
 [Supplemental FFT Demos](http://www.jezzamon.com/fourier/index.html)
 
