@@ -8,10 +8,10 @@ You need to download the VLC player from [HERE](https://www.videolan.org/)
 
 In the installer, I unchecked the web plugins.  you shouldn't need these.
 
-Then, in Reaper, check Preferences > Video/Rex/Misc and click Show Available Decoder Information.  It should look something like this:
+Then, in Reaper, check Preferences > Video/Rex/Misc and click Show Available Decoder Information.  It should look something [like this](https://imgur.com/a/YJRBkR5)
 
-![](https://imgur.com/a/YJRBkR5)
 
+Also, if you forget how to render video (as WEBM please!), [here's a refresher](https://docs.google.com/document/d/1lyYhiCBcFWdTNpawd_aliKmS_cWuGRJJSpvW0MW8tvg/edit?usp=sharing)
 
 
 Week 2
