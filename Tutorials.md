@@ -4,6 +4,10 @@ Some supplementary tutorials
 
 [Reaper Tutorial: Take Envelopes](https://docs.google.com/document/d/1oDB1XREq4gwHLu0BPbqV5Hb1wK413bZkx3WMs4KwrK8/edit?usp=sharing)
 
+[Reaper Tutorial: Rendering Video](https://docs.google.com/document/d/1lyYhiCBcFWdTNpawd_aliKmS_cWuGRJJSpvW0MW8tvg/edit?usp=sharing)
+
+[Reaper Tutorial: Rendering Audio](https://docs.google.com/document/d/1u33zeQcDhvRbJRrL2OdQ2vjyfth48lWYiCvT-erEX1c/edit?usp=sharing)
+
 Week 3
 ------
 Windows Users may have issues with mp4 video files.  These end up working better than gifs in reaper for connecting audio to video.
@@ -15,11 +19,4 @@ In the installer, I unchecked the web plugins.  you shouldn't need these.
 Then, in Reaper, check Preferences > Video/Rex/Misc and click Show Available Decoder Information.  It should look something [like this](https://imgur.com/a/YJRBkR5)
 
 
-Also, if you forget how to render video (as WEBM please!), [here's a refresher](https://docs.google.com/document/d/1lyYhiCBcFWdTNpawd_aliKmS_cWuGRJJSpvW0MW8tvg/edit?usp=sharing)
-
-
-Week 2
-------
-
-[Here's a link to the Week 2 tutorial on Rendering audio](https://docs.google.com/document/d/1u33zeQcDhvRbJRrL2OdQ2vjyfth48lWYiCvT-erEX1c/edit?usp=sharing)
 
