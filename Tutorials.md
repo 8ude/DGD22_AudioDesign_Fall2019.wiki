@@ -1,5 +1,9 @@
 Some supplementary tutorials
 
+[Tutorial on Making a Build in Unity](https://docs.google.com/document/d/1VW6J1PAGQ95Zgd4jGxv8iF7ky8drfmOyX_tu4tuZ7aU/edit?usp=sharing)
+
+[Reaper Tutorial: Take Envelopes](https://docs.google.com/document/d/1oDB1XREq4gwHLu0BPbqV5Hb1wK413bZkx3WMs4KwrK8/edit?usp=sharing)
+
 Week 3
 ------
 Windows Users may have issues with mp4 video files.  These end up working better than gifs in reaper for connecting audio to video.
