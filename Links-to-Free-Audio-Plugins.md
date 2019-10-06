@@ -26,7 +26,7 @@ If you want to get more technical, look up "Free Reverb Impulse responses." [Her
 
 the Reaper ReaVerb plugin can use these - under "Impulse Response Generation" click "Add" then "File," and pick one of these files
 
-![](https://imgur.com/a/nhROcXS)
+![](https://i.imgur.com/YjDbPgr.png)
 
 **Distortion/Bitcrush**
 
