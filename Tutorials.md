@@ -1,5 +1,7 @@
 Some supplementary tutorials
 
+[Removing Noise in Audition](https://docs.google.com/document/d/1CyOA6IpPbwDO8XPLdW1UjN3bRXsIHqxTAscwvsiAIMI/edit?usp=sharing)
+
 [Tutorial on Making a Build in Unity](https://docs.google.com/document/d/1VW6J1PAGQ95Zgd4jGxv8iF7ky8drfmOyX_tu4tuZ7aU/edit?usp=sharing)
 
 [Reaper Tutorial: Take Envelopes](https://docs.google.com/document/d/1oDB1XREq4gwHLu0BPbqV5Hb1wK413bZkx3WMs4KwrK8/edit?usp=sharing)
